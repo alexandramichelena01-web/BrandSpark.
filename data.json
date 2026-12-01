@@ -1,0 +1,70 @@
+{
+  "sectoresComerciales": [
+    {
+      "id": "tecnologia",
+      "nombre": "Tecnología",
+      "prefijos": ["Nova", "Pulse", "Core", "Nexa", "Órbita", "Vértice"],
+      "sufijos": ["Labs", "Tech", "Cloud", "Systems", "Digital", "IO"],
+      "terminacionesVocal": ["ix", "ia", "on", "is", "en", "o"],
+      "terminacionesConsonante": ["nova", "ly", "byte", "flow", "core", "hub"],
+      "plantillasEslogan": [
+        "Soluciones inteligentes con enfoque {resumen}.",
+        "Tecnología diseñada para impulsar lo {principal}.",
+        "Innovación real: {resumen} en cada clic."
+      ]
+    },
+    {
+      "id": "moda",
+      "nombre": "Moda",
+      "prefijos": ["Maison", "Atelier", "Aura", "Velo", "Loom", "Seda"],
+      "sufijos": ["Studio", "Co.", "Atelier", "Boutique", "Wear", "Haus"],
+      "terminacionesVocal": ["ia", "a", "é", "is", "ella", "o"],
+      "terminacionesConsonante": ["moda", "vera", "lux", "chic", "nova", "line"],
+      "plantillasEslogan": [
+        "Donde el diseño {resumen} define tu propia firma.",
+        "Prendas con carácter: auténtico estilo {resumen}.",
+        "Eleva tu presencia con un sello {principal} e inolvidable."
+      ]
+    },
+    {
+      "id": "gastronomia",
+      "nombre": "Gastronomía",
+      "prefijos": ["Origen", "Brasa", "Mesa", "Aroma", "Raíz", "Cosecha"],
+      "sufijos": ["Bistró", "Cocina", "Fusión", "Market", "Taller", "Bar"],
+      "terminacionesVocal": ["ía", "era", "a", "ón", "ella", "o"],
+      "terminacionesConsonante": ["gourmet", "mesa", "deli", "sabor", "viva", "sol"],
+      "plantillasEslogan": [
+        "Sabores con esencia {resumen} directo a tu mesa.",
+        "Una experiencia culinaria pensada desde lo {principal}.",
+        "Pasión artesanal que celebra lo {resumen} en cada plato."
+      ]
+    },
+    {
+      "id": "marketing",
+      "nombre": "Marketing",
+      "prefijos": ["Spark", "Impulso", "Brújula", "Faro", "Eco", "Trazo"],
+      "sufijos": ["Agency", "Media", "Growth", "Creative", "Studio", "Lab"],
+      "terminacionesVocal": ["ia", "ix", "is", "a", "o", "en"],
+      "terminacionesConsonante": ["pulse", "boost", "media", "mind", "wave", "spot"],
+      "plantillasEslogan": [
+        "Estrategias creativas con impacto {resumen}.",
+        "Hacemos que tu marca destaque por su esencia {principal}.",
+        "Comunicación con propósito: {resumen} para conquistar tu mercado."
+      ]
+    }
+  ],
+  "historialFavoritos": [
+    {
+      "id": "fav-inicial-1",
+      "tipo": "Nombre",
+      "texto": "Nubix Labs",
+      "sector": "Tecnología"
+    },
+    {
+      "id": "fav-inicial-2",
+      "tipo": "Eslogan",
+      "texto": "Donde el diseño moderno, elegante y lindo define tu propia firma.",
+      "sector": "Moda"
+    }
+  ]
+}

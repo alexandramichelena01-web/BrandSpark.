@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrandSpark | Estudio Creativo de Identidad Corporativa</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f46e5'/%3E%3Cpath d='M32 10 L37 27 L54 32 L37 37 L32 54 L27 37 L10 32 L27 27 Z' fill='white'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="encabezado-corporativo">
+        <div class="fondo-cuadricula" aria-hidden="true"></div>
+
+        <div class="contenedor-navegacion">
+            <div class="marca-logo">
+                <span class="insignia-marca" aria-hidden="true">✦</span>
+                <div>
+                    <h1>BrandSpark</h1>
+                    <p>Estudio Creativo de Identidad &amp; Naming</p>
+                </div>
+            </div>
+            <nav class="menu-navegacion" aria-label="Navegación principal">
+                <a href="#modulo-configuracion">Configurar</a>
+                <a href="#modulo-sugerencias">Propuestas</a>
+                <a href="#modulo-favoritos">Favoritos</a>
+            </nav>
+        </div>
+
+        <div class="banner-hero">
+            <span class="pildora-hero">✨ Motor de Branding Creativo en Tiempo Real</span>
+            <h2>Convierte tus ideas en una <span class="texto-degradado">marca inolvidable</span></h2>
+            <p>Combina tu sector comercial con tus palabras clave y obtén nombres originales y eslóganes con personalidad en cuestión de segundos.</p>
+
+            <div class="beneficios-hero" aria-hidden="true">
+                <span class="badge-hero badge-cian">⚡ Fusión Fonética</span>
+                <span class="badge-hero badge-magenta">🎨 Eslóganes de Impacto</span>
+                <span class="badge-hero badge-ambar">★ Colección Instantánea</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="contenedor-principal">
+        <!-- Módulo de configuración de marca -->
+        <section id="modulo-configuracion" class="tarjeta-panel panel-destacado">
+            <div class="cabecera-seccion">
+                <div>
+                    <h2>1. Configura tu Marca</h2>
+                    <p class="descripcion-seccion">
+                        Elige tu sector, escribe palabras clave (mínimo 3 letras, sin números) o haz clic en una chispa rápida.
+                    </p>
+                </div>
+                <span class="etiqueta-paso">✦ Laboratorio Creativo</span>
+            </div>
+
+            <div class="barra-chips" aria-label="Ejemplos rápidos de inspiración">
+                <span class="titulo-chips">Prueba una idea:</span>
+                <button type="button" class="chip-ejemplo" data-sector="gastronomia" data-palabra="café origen">☕ Café Origen</button>
+                <button type="button" class="chip-ejemplo" data-sector="tecnologia" data-palabra="nube ágil">⚡ Nube Ágil</button>
+                <button type="button" class="chip-ejemplo" data-sector="moda" data-palabra="moderno, elegante, lindo">✨ Moda Elegante</button>
+                <button type="button" class="chip-ejemplo" data-sector="marketing" data-palabra="pulso digital">🚀 Pulso Digital</button>
+                <button type="button" class="chip-ejemplo" data-sector="gastronomia" data-palabra="brasa viva">🔥 Brasa Viva</button>
+            </div>
+
+            <div id="mensaje-estado" class="mensaje-estado oculto" role="alert" aria-live="polite"></div>
+
+            <form id="formulario-branding" class="formulario-branding" novalidate>
+                <div class="grupo-campo">
+                    <label for="selector-sector">Sector Comercial</label>
+                    <select id="selector-sector" name="sector">
+                        <option value="">Cargando sectores...</option>
+                    </select>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="entrada-palabras-clave">Palabras Clave del Negocio</label>
+                    <input
+                        type="text"
+                        id="entrada-palabras-clave"
+                        name="palabrasClave"
+                        placeholder="Ej: moderno, elegante, urbano"
+                        maxlength="60"
+                    >
+                </div>
+
+                <button type="submit" id="boton-generar" class="boton-primario">
+                    <span>✦ Generar Identidad</span>
+                </button>
+            </form>
+        </section>
+
+        <!-- Contenedor de sugerencias en tiempo real -->
+        <section id="modulo-sugerencias" class="tarjeta-panel">
+            <div class="cabecera-seccion">
+                <div>
+                    <h2>2. Propuestas Generadas</h2>
+                    <p class="descripcion-seccion">Nombres originales listos para registrar y eslóganes memorables.</p>
+                </div>
+                <span id="etiqueta-sector-activo" class="etiqueta-info">Esperando configuración</span>
+            </div>
+            <div id="contenedor-sugerencias" class="cuadricula-tarjetas">
+                <p class="estado-vacio">
+                    ✨ Elige un sector o pulsa una de las ideas rápidas arriba para descubrir tus primeras marcas.
+                </p>
+            </div>
+        </section>
+
+        <!-- Panel de historial de favoritos -->
+        <section id="modulo-favoritos" class="tarjeta-panel panel-favoritos">
+            <div class="cabecera-seccion">
+                <div>
+                    <h2>3. Historial de Favoritos</h2>
+                    <p class="descripcion-seccion">Tu tablero personal con las mejores ideas guardadas.</p>
+                </div>
+                <span id="contador-favoritos" class="etiqueta-contador">0 guardados</span>
+            </div>
+            <div id="lista-favoritos" class="cuadricula-tarjetas"></div>
+        </section>
+    </main>
+
+    <footer class="pie-pagina">
+        <p>BrandSpark &copy; 2026 &mdash; Diseñado para emprendedores con visión creativa</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
